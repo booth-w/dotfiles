@@ -45,6 +45,7 @@ return {
 			extensions = {
 				file_browser = {
 					initial_mode = "normal",
+					respect_gitignore = false,
 					mappings = {
 						["n"] = {
 							["e"] = "select_default",

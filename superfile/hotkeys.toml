@@ -49,7 +49,7 @@ copy_present_working_directory = ['c', '']
 toggle_footer = ['F', '']
 # =================================================================================================
 # Typing hotkeys (can conflict with all hotkeys)
-confirm_typing = ['enter', '']
+confirm_typing = ['l', 'enter']
 cancel_typing = ['ctrl+c', 'esc']
 # =================================================================================================
 # Normal mode hotkeys (can conflict with other modes, cannot conflict with global hotkeys)
